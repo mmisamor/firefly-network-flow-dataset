@@ -6,6 +6,10 @@ ESnet Stardust. The dataset has 28 fields and is distributed as 32 Parquet
 partitions by UTC flow start date. Download the data, field dictionary, and
 validation results from [Zenodo](https://doi.org/10.5281/zenodo.24744888).
 
+## Technical Report
+
+Misa Moreira, C. (2026). **FireflyFlow: A Month of Scientific Network Flow Telemetry.** Zenodo. https://doi.org/10.5281/zenodo.24837849
+
 ## Read the release
 
 With Python 3.10 or later and [uv](https://docs.astral.sh/uv/) on Linux or macOS,
