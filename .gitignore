@@ -1,0 +1,23 @@
+# Python bytecode and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Tool caches and build output
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+.coverage
+build/
+dist/
+*.egg-info/
+
+# Local secrets and configuration
+.env
+.env.*
+
+# Repository folders
+/data/*
+/docs/*
+/paper/*
