@@ -94,6 +94,10 @@ collection, reconstruction, and validation modules from that revision.
 uv run --locked python -m unittest discover -s tests
 ```
 
+## Documentation
+
+[FireflyFlow: A Month of Scientific Network Flow Telemetry](docs/FireflyFlow_Dataset.pdf)
+
 ## License
 
 The code is licensed under the [GNU Affero General Public License v3.0](LICENSE).
