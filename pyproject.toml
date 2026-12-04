@@ -1,5 +1,5 @@
 [project]
-name = "network-tokenization"
+name = "firefly-network-flow-dataset"
 version = "0.1.0"
 description = "Utilities for exporting and exploring Firefly network telemetry."
 readme = "README.md"
